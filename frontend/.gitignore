@@ -1,0 +1,149 @@
+# ------------------------------------------
+# Environment variables and secrets
+# ------------------------------------------
+.env
+.env.*
+!.env.example
+
+# API keys, credentials, and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials.json
+
+# ------------------------------------------
+# Python virtual environments
+# ------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ------------------------------------------
+# Python cache and compiled files
+# ------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ------------------------------------------
+# Python package/build artifacts
+# ------------------------------------------
+build/
+dist/
+.eggs/
+*.egg
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+
+# ------------------------------------------
+# Python testing and coverage
+# ------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+test-results/
+
+# ------------------------------------------
+# Python type checking and linting
+# ------------------------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.ruff_cache/
+
+# ------------------------------------------
+# Node.js and React
+# ------------------------------------------
+node_modules/
+frontend/node_modules/
+
+# ------------------------------------------
+# Vite build output
+# ------------------------------------------
+dist/
+frontend/dist/
+
+# ------------------------------------------
+# npm and package manager logs
+# ------------------------------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------------------
+# Local environment and configuration
+# ------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------------------------------------------
+# Application logs
+# ------------------------------------------
+*.log
+logs/
+
+# ------------------------------------------
+# Local databases
+# ------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# ------------------------------------------
+# Uploaded documents and generated data
+# ------------------------------------------
+# Ignore private/local college documents.
+# Remove these rules if you want to version-control
+# approved, non-sensitive sample documents.
+data/uploads/
+data/private/
+
+# ------------------------------------------
+# AI models and vector database files
+# ------------------------------------------
+chroma_db/
+chroma/
+vector_db/
+embeddings_cache/
+models/
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# ------------------------------------------
+# Temporary files and backups
+# ------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ------------------------------------------
+# Operating system files
+# ------------------------------------------
+$RECYCLE.BIN/
+System Volume Information/
